@@ -10,18 +10,12 @@ Today I learnt variable.
 <img width="856" alt="Screenshot 2025-04-24 at 11 12 46 AM" src="https://github.com/user-attachments/assets/6a55adf2-e05d-4969-bfe0-f2f2d25dc5f0" />
 
 Q1: how to add spaces between words
-int message = 3;
-double temperature = 34.4;
-Console.Write("Hello Bob!" +"" + "You have" + message + "messages in your inbox." + "The temperature is" + temperature + "celsius.");
+<img width="1140" alt="Screenshot 2025-04-24 at 12 49 30 PM" src="https://github.com/user-attachments/assets/b7bbd402-fb81-4e20-baba-c6f2978b5f40" />
+It comes as :
 <img width="721" alt="Screenshot 2025-04-24 at 12 27 57 PM" src="https://github.com/user-attachments/assets/bca77bbb-8fac-4909-8f47-d7210d9c3c35" />
 I gave it another try, but still come up with the same output.
-int message = 3;
-double temperature = 34.4;
-Console.Write("Hello Bob!");
-Console.Write("You have");
-Console.Write(message + "messages");
-Console.Write("in your inbox.");
-Console.Write("The temperature is" + temperature + "celsius.");
+<img width="548" alt="Screenshot 2025-04-24 at 12 49 46 PM" src="https://github.com/user-attachments/assets/47382e75-755c-486d-a1d4-d07dd8403745" />
+But still the same.
 
 ps: 
 
