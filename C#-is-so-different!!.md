@@ -27,5 +27,18 @@ ps:
 
 <img width="856" alt="Screenshot 2025-04-24 at 11 25 17 AM" src="https://github.com/user-attachments/assets/6fea1ba9-2c06-4f6d-be61-13f54dc27a8e" />
 
+solution:
+string name = "Bob";
+int messages = 3;
+decimal temperature = 34.4m;
+
+Console.Write("Hello, ");
+Console.Write(name);
+Console.Write("! You have ");
+Console.Write(messages);
+Console.Write(" messages in your inbox. The temperature is ");
+Console.Write(temperature);
+Console.Write(" celsius.");
+
 
 
