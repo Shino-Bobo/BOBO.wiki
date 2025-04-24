@@ -28,17 +28,8 @@ ps:
 <img width="856" alt="Screenshot 2025-04-24 at 11 25 17 AM" src="https://github.com/user-attachments/assets/6fea1ba9-2c06-4f6d-be61-13f54dc27a8e" />
 
 solution:
-string name = "Bob";
-int messages = 3;
-decimal temperature = 34.4m;
 
-Console.Write("Hello, ");
-Console.Write(name);
-Console.Write("! You have ");
-Console.Write(messages);
-Console.Write(" messages in your inbox. The temperature is ");
-Console.Write(temperature);
-Console.Write(" celsius.");
 
+<img width="629" alt="Screenshot 2025-04-24 at 12 44 54 PM" src="https://github.com/user-attachments/assets/b8fa9af0-d54e-46e7-8a2a-7fb9e1c76a59" />
 
 
