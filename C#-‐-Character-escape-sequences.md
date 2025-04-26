@@ -8,10 +8,14 @@ So far, I got something want to remember:
 <img width="276" alt="Screenshot 2025-04-26 at 12 24 38 PM" src="https://github.com/user-attachments/assets/dd414c78-9293-45d1-81b5-c45886274f14" />
 
 
+
+
 2.My question is how to generate this output
 
 
+
 <img width="305" alt="Screenshot 2025-04-26 at 12 14 17 PM" src="https://github.com/user-attachments/assets/3328ab0b-d8b3-4a5f-be92-5fe6d1ce1bff" />
+
 
 
 by using variables
