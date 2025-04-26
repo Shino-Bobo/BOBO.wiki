@@ -1,5 +1,4 @@
-
-3. For the code below, can I use
+For the code below, can I use
 
  
 string firstName = "Bob";
