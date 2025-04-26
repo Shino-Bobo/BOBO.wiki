@@ -11,7 +11,9 @@ So far, I got something want to remember:
 
 by using variables
 
-such as var invoice = 1022 plus Console.Writeine("Invoice:" + invoice + "\t\tCompleted!");??
+such as 
+var invoice = 1022;
+Console.Writeine("Invoice:" + invoice + "\t\tCompleted!");
 
 to instead of Console.WriteLine("Invoice:1022\t\tCompleted!");
 
