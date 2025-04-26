@@ -1,7 +1,12 @@
 So far, I got something want to remember:
 
 1. Console.WriteLine means to start a new line after that, \n also can start a new line, one is auto, another is manual. \n means spaces between lines, \t means spaces in same line, between words. Console.WriteLine("Hello");Console.WriteLine("World"); the same as Console.WriteLine("Hello\nWorld!");
-<img width="370" alt="Screenshot 2025-04-26 at 11 23 33 AM" src="https://github.com/user-attachments/assets/1bd01a1a-4c8c-40b6-8fa4-de530f0e1d0e" />
+
+<img width="508" alt="Screenshot 2025-04-26 at 12 24 28 PM" src="https://github.com/user-attachments/assets/5871fd75-2ba3-48d5-af16-a3388ae4ee80" />
+
+
+<img width="276" alt="Screenshot 2025-04-26 at 12 24 38 PM" src="https://github.com/user-attachments/assets/dd414c78-9293-45d1-81b5-c45886274f14" />
+
 
 2.My question is how to generate this output
 
