@@ -4,7 +4,9 @@ So far, I got something want to remember:
 <img width="370" alt="Screenshot 2025-04-26 at 11 23 33 AM" src="https://github.com/user-attachments/assets/1bd01a1a-4c8c-40b6-8fa4-de530f0e1d0e" />
 
 2.my question is how to generate this output
+
 <img width="305" alt="Screenshot 2025-04-26 at 12 14 17 PM" src="https://github.com/user-attachments/assets/3328ab0b-d8b3-4a5f-be92-5fe6d1ce1bff" />
+
 by using variables
 such as var invoice = 1022 plus Console.Writeine("Invoice:" + invoice + "\t\tCompleted!");??
 to instead of Console.WriteLine("Invoice:1022\t\tCompleted!");
