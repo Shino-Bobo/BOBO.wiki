@@ -17,13 +17,8 @@ Console.WriteLine(message+firstName);
 <img width="420" alt="Screenshot 2025-04-26 at 8 33 50 PM" src="https://github.com/user-attachments/assets/e9e33485-2a74-47ca-a458-8533775805ba" />
 
 Solution
-string projectName = "ACME";
-string englishLocation = $@"c:\Exercise\{projectName}\data.txt";
-Console.WriteLine($"View English output:\n\t\t{englishLocation}\n");
 
-string russianMessage = "\u041f\u043e\u0441\u043c\u043e\u0442\u0440\u0435\u0442\u044c \u0440\u0443\u0441\u0441\u043a\u0438\u0439 \u0432\u044b\u0432\u043e\u0434";
-string russianLocation = $@"c:\Exercise\{projectName}\ru-RU\data.txt";
-Console.WriteLine($"{russianMessage}:\n\t\t{russianLocation}\n");
+<img width="632" alt="Screenshot 2025-04-26 at 8 46 34 PM" src="https://github.com/user-attachments/assets/466c6141-1b61-4c9d-b4a0-a08e3b7a6e10" />
 
 
 
